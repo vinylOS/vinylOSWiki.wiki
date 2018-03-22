@@ -11,7 +11,10 @@ Example:
 `Instantiate (shot, this.transform.position, this.transform.rotation);`
 `}`
 
-Tune your own scratch manually but fast in Unity project try to use some public values for VinylInput, then change them in run-time in Unity and get the values back to your code:
+
+
+It is recommended to tune your own scratch manually so that it fits best to your project and desire:
+in Unity project try to use some public values for VinylInput, then change them in run-time in Unity and get the values back to your code:
 
 Example:
 
