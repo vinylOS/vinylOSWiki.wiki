@@ -19,9 +19,9 @@ in Unity project try to use some public values for VinylInput, then change them 
 Example:
 
 `public int numScratchesNeedToShoot = 3;`<br>
-`public float minScratchTimeToShoot = 0.0f;`
+`public float minScratchTimeToShoot = 0.0f;`<br>
 `public float maxScratchTimeToShoot = 0.18f;`
 
-`if(VinylInput.IsScratching(numScratchesNeedToShoot, minScratchTimeToShoot, maxScratchTimeToShoot) && VinylInput.DirectionJustChanged()){`
+`if(VinylInput.IsScratching(numScratchesNeedToShoot, minScratchTimeToShoot, maxScratchTimeToShoot) && VinylInput.DirectionJustChanged()){`<br>
 `Instantiate (shot, this.transform.position, this.transform.rotation);`
 `}`
