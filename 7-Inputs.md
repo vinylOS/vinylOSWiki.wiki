@@ -19,6 +19,6 @@ Example:
 `public float minScratchTimeToShoot = 0.0f;`
 `public float maxScratchTimeToShoot = 0.18f;`
 
-`if(VinylInput.IsScratching(3, 0.0f, 0.18f) && VinylInput.DirectionJustChanged()){`
+`if(VinylInput.IsScratching(numScratchesNeedToShoot, minScratchTimeToShoot, maxScratchTimeToShoot) && VinylInput.DirectionJustChanged()){`
 `Instantiate (shot, this.transform.position, this.transform.rotation);`
 `}`
